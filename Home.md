@@ -10,7 +10,7 @@ https://secure-refuge-96261.herokuapp.com/
 * introsde/user/updategoal/{goalId} - update goal by id
 * introsde/user/updateLs/{LsId} - update ls by id
 
-# Example to put as JSON object to update lifestatus
+# Example input to update lifestatus
 `{"value":"165","measureName":"height"}`
 
 # To run the code
